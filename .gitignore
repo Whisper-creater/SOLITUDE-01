@@ -1,0 +1,9 @@
+/renders/
+/concepts/B09/*.blend
+/concepts/B08/
+/project/frames/
+*.blend[0-9]*
+__pycache__/
+*.pyc
+.env
+/assets/
